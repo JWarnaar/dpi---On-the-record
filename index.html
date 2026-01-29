@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop: Presentation & Storytelling</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <!-- Slide Indicators -->
+        <div class="slide-indicators">
+            <button class="indicator active" data-slide="0" aria-label="Go to slide 1">1</button>
+            <button class="indicator" data-slide="1" aria-label="Go to slide 2">2</button>
+            <button class="indicator" data-slide="2" aria-label="Go to slide 3">3</button>
+        </div>
+
+        <!-- Slides Container -->
+        <div class="slides-container" id="slidesContainer">
+
+            <!-- Slide 1: The Hook -->
+            <div class="slide active" id="slide-0">
+                <div class="slide-content">
+                    <div class="slide-header">
+                        <span class="slide-number">01</span>
+                        <h1>The Hook</h1>
+                        <p class="slide-subtitle">Capture attention from the very first moment</p>
+                    </div>
+
+                    <div class="slide-body">
+                        <div class="prompt-section">
+                            <h2>What's the one thing you want your audience to remember?</h2>
+                            <textarea
+                                class="input-field"
+                                id="hookMessage"
+                                placeholder="Write your core message here..."
+                                rows="3"
+                            ></textarea>
+                        </div>
+
+                        <div class="tips-grid">
+                            <div class="tip-card">
+                                <div class="tip-icon">?</div>
+                                <h3>Start with a Question</h3>
+                                <p>Engage your audience by making them think immediately</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-icon">!</div>
+                                <h3>Share a Surprising Fact</h3>
+                                <p>Challenge assumptions to create curiosity</p>
+                            </div>
+                            <div class="tip-card">
+                                <div class="tip-icon">"</div>
+                                <h3>Tell a Brief Story</h3>
+                                <p>Connect emotionally before presenting logic</p>
+                            </div>
+                        </div>
+
+                        <div class="reflection-box">
+                            <label for="hookChoice">My opening hook will be:</label>
+                            <select id="hookChoice" class="select-field">
+                                <option value="">Choose your approach...</option>
+                                <option value="question">A thought-provoking question</option>
+                                <option value="statistic">A surprising statistic</option>
+                                <option value="story">A personal story</option>
+                                <option value="quote">A powerful quote</option>
+                                <option value="demonstration">A live demonstration</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: The Journey -->
+            <div class="slide" id="slide-1">
+                <div class="slide-content">
+                    <div class="slide-header">
+                        <span class="slide-number">02</span>
+                        <h1>The Journey</h1>
+                        <p class="slide-subtitle">Guide your audience through a clear narrative</p>
+                    </div>
+
+                    <div class="slide-body">
+                        <div class="journey-builder">
+                            <h2>Build Your Story Arc</h2>
+
+                            <div class="story-arc">
+                                <div class="arc-point" data-point="setup">
+                                    <div class="arc-marker">1</div>
+                                    <div class="arc-content">
+                                        <h3>Setup</h3>
+                                        <input type="text" class="arc-input" id="arcSetup" placeholder="Set the scene...">
+                                    </div>
+                                </div>
+
+                                <div class="arc-connector"></div>
+
+                                <div class="arc-point" data-point="conflict">
+                                    <div class="arc-marker">2</div>
+                                    <div class="arc-content">
+                                        <h3>Challenge</h3>
+                                        <input type="text" class="arc-input" id="arcConflict" placeholder="What problem arose?">
+                                    </div>
+                                </div>
+
+                                <div class="arc-connector"></div>
+
+                                <div class="arc-point" data-point="resolution">
+                                    <div class="arc-marker">3</div>
+                                    <div class="arc-content">
+                                        <h3>Resolution</h3>
+                                        <input type="text" class="arc-input" id="arcResolution" placeholder="How was it solved?">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="structure-options">
+                            <h3>Choose Your Structure</h3>
+                            <div class="structure-grid">
+                                <label class="structure-card">
+                                    <input type="radio" name="structure" value="problem-solution">
+                                    <div class="structure-content">
+                                        <strong>Problem → Solution</strong>
+                                        <span>Classic and effective</span>
+                                    </div>
+                                </label>
+                                <label class="structure-card">
+                                    <input type="radio" name="structure" value="chronological">
+                                    <div class="structure-content">
+                                        <strong>Chronological</strong>
+                                        <span>Tell it as it happened</span>
+                                    </div>
+                                </label>
+                                <label class="structure-card">
+                                    <input type="radio" name="structure" value="comparison">
+                                    <div class="structure-content">
+                                        <strong>Before → After</strong>
+                                        <span>Show transformation</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: The Impact -->
+            <div class="slide" id="slide-2">
+                <div class="slide-content">
+                    <div class="slide-header">
+                        <span class="slide-number">03</span>
+                        <h1>The Impact</h1>
+                        <p class="slide-subtitle">Leave a lasting impression and inspire action</p>
+                    </div>
+
+                    <div class="slide-body">
+                        <div class="impact-section">
+                            <h2>Craft Your Call to Action</h2>
+
+                            <div class="cta-builder">
+                                <div class="cta-prompt">
+                                    <label>After hearing my presentation, I want my audience to:</label>
+                                    <div class="cta-options">
+                                        <label class="cta-option">
+                                            <input type="checkbox" name="cta" value="think">
+                                            <span class="cta-label">Think differently about...</span>
+                                            <input type="text" class="cta-detail" id="ctaThink" placeholder="what topic?">
+                                        </label>
+                                        <label class="cta-option">
+                                            <input type="checkbox" name="cta" value="feel">
+                                            <span class="cta-label">Feel inspired to...</span>
+                                            <input type="text" class="cta-detail" id="ctaFeel" placeholder="do what?">
+                                        </label>
+                                        <label class="cta-option">
+                                            <input type="checkbox" name="cta" value="do">
+                                            <span class="cta-label">Take this specific action:</span>
+                                            <input type="text" class="cta-detail" id="ctaDo" placeholder="what action?">
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="closing-section">
+                            <h3>Your Closing Statement</h3>
+                            <textarea
+                                class="input-field closing-textarea"
+                                id="closingStatement"
+                                placeholder="Write a memorable closing line that ties back to your hook..."
+                                rows="3"
+                            ></textarea>
+                        </div>
+
+                        <div class="summary-preview">
+                            <button class="preview-btn" id="previewBtn">
+                                Preview Your Story Structure
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <button class="nav-btn prev-btn" id="prevBtn" disabled>
+                <span class="nav-arrow">←</span>
+                <span class="nav-text">Previous</span>
+            </button>
+            <button class="nav-btn next-btn" id="nextBtn">
+                <span class="nav-text">Next</span>
+                <span class="nav-arrow">→</span>
+            </button>
+        </div>
+
+        <!-- Preview Modal -->
+        <div class="modal" id="previewModal">
+            <div class="modal-content">
+                <button class="modal-close" id="modalClose">&times;</button>
+                <h2>Your Story Structure</h2>
+                <div class="preview-content" id="previewContent">
+                    <!-- Dynamically populated -->
+                </div>
+                <button class="modal-action" id="exportBtn">Export as Text</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
